@@ -1,0 +1,3 @@
+.primera:has(> div > img){
+    border-width: thin;
+}

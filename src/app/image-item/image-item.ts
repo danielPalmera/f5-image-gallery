@@ -9,4 +9,5 @@ import { ImageInterfaceTs } from '../interfaces/image-interface.ts';
 })
 export class ImageItem {
   imagen = input.required<ImageInterfaceTs>();
+  esPrimera = input(false);
 }
