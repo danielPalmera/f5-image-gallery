@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('f5-image-gallery');
+  protected readonly title = signal('f5 image-gallery');
 }
