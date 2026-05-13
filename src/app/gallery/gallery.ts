@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { ImageInterfaceTs } from '../interfaces/image-interface.ts';
+import { ImageItem } from '../image-item/image-item';
 
 @Component({
   selector: 'app-gallery',
-  imports: [],
+  imports: [ImageItem],
   templateUrl: './gallery.html',
   styleUrl: './gallery.css',
 })
