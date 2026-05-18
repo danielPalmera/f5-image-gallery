@@ -4,7 +4,7 @@ import { Gallery } from "./gallery/gallery";
 
 @Component({
   selector: 'app-root',
-  imports: [Gallery],
+  imports: [Gallery, RouterOutlet],
   templateUrl: './app.html',
   styleUrls: ['./app.css']
 })

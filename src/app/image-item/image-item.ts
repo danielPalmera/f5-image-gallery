@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, input, output } from '@angular/core';
 import { ImageInterfaceTs } from '../interfaces/image-interface.ts';
 
 @Component({
@@ -9,10 +9,10 @@ import { ImageInterfaceTs } from '../interfaces/image-interface.ts';
 export class ImageItem {
   imagen = input.required<ImageInterfaceTs>();
   esPrimera = input(false);
+  imagenBorrada = output<string>();
 
-  borrarImagen() {
-    console.log('Imagen borrada:', this.imagen);
-    // Aquí puedes agregar la lógica para eliminar la imagen
+  borrarImagen(id: string) {
+    this.imagenBorrada.emit(id);
   }
 
 }

@@ -111,4 +111,8 @@ export class Gallery {
       alt: 'Imagen 20',
     },
   ];
+
+  eliminarImagen(id: string): void {
+    this.listaImagenes = this.listaImagenes.filter((imagen) => imagen.id !== id);
+  }
 }
